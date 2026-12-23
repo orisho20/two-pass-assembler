@@ -31,7 +31,7 @@ flowchart LR
     D --> E[prog.ob / .ent / .ext]
 ```
 
-- **10 modules** (~2,400 lines including documentation): pre-assembler, first pass, second pass,
+- **10 modules** (~2,550 lines including documentation): pre-assembler, first pass, second pass,
   symbol table, macro table, memory image, operation table, assembler context, utilities, driver.
 - **No global state.** Each source file gets its own context struct that owns every table and
   buffer, so files never affect each other and cleanup is a single call.
@@ -49,7 +49,7 @@ Correctness was treated as something to measure, not assume:
 
 - **Golden test** – the worked example from the course booklet produces the published result:
   every address and machine word, entry and external reference.
-- **Regression suite** – 109 cases covering directives, operations, addressing modes, error handling
+- **Regression suite** – 116 cases covering directives, operations, addressing modes, error handling
   and boundary values (21-bit immediates, 24-bit data, the 2²¹-cell memory limit), run with
   `make test` against reviewed expected results.
 - **Differential fuzzing** – over 100,000 generated programs (valid, mutated and macro-heavy) during
@@ -97,6 +97,11 @@ Error in 'firstpass.am' at line 3: Symbol name too long
 Error in 'firstpass.am' at line 6: No instruction/directive after symbol
 ...
 ```
+
+## Development notes
+
+I wrote the original implementation as the course's final project. I then used an AI assistant to
+improve it: it contributed fixes, the test suite and the fuzzing described under *Verification*.
 
 ## Tech
 
