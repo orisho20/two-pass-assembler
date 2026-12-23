@@ -1,0 +1,10 @@
+Error in 'preassembler.as' at line 4: Invalid macro name: reserved keyword
+Error in 'preassembler.as' at line 6: Macro name contains invalid characters
+Error in 'preassembler.as' at line 8: Macro name contains invalid characters
+Error in 'preassembler.as' at line 10: Macro name is empty
+Error in 'preassembler.as' at line 12: Extra content after macro name
+Error in 'preassembler.as' at line 17: Macro already exists
+Error in 'preassembler.as' at line 19: Macro name exceeds 31 characters
+Error in 'preassembler.as' at line 21: Extra content after macro name
+Error in 'preassembler.as' at line 22: Line exceeds 80 characters
+Error in 'preassembler.as' at line 23: Invalid symbol name: reserved or macro name

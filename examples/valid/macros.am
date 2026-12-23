@@ -1,0 +1,19 @@
+        .entry  START
+        .entry  MSG
+        .extern PRINT
+        mov     ARR, r1
+        mov     ARR, r2
+START:  cmp     r1, r2
+        bne     &DONE
+        mov     r1, r3
+        mov     r2, r1
+        mov     r3, r2
+
+        inc     COUNT
+        jsr     PRINT
+DONE:   prn     COUNT
+        jmp     PRINT
+        stop
+ARR:    .data   3, 1, 2
+COUNT:  .data   0
+MSG:    .string "sorted"

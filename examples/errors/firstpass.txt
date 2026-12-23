@@ -1,0 +1,38 @@
+Error in 'firstpass.am' at line 1: Invalid symbol name: first character must be alphabetic
+Error in 'firstpass.am' at line 2: Invalid symbol name: only alphanumeric characters allowed
+Error in 'firstpass.am' at line 3: Symbol name too long
+Error in 'firstpass.am' at line 4: Invalid symbol name: reserved or macro name
+Error in 'firstpass.am' at line 5: Invalid symbol name: reserved or macro name
+Error in 'firstpass.am' at line 6: No instruction/directive after symbol
+Error in 'firstpass.am' at line 8: Symbol name already defined
+Error in 'firstpass.am' at line 9: Invalid operation
+Error in 'firstpass.am' at line 10: Invalid operation
+Error in 'firstpass.am' at line 11: No values for data directive
+Error in 'firstpass.am' at line 12: Invalid comma
+Error in 'firstpass.am' at line 13: Invalid comma
+Error in 'firstpass.am' at line 14: Invalid comma
+Error in 'firstpass.am' at line 15: Invalid numeric data value
+Error in 'firstpass.am' at line 16: Invalid numeric data value
+Error in 'firstpass.am' at line 17: Data value does not fit in a 24-bit word
+Error in 'firstpass.am' at line 18: No string for the string directive
+Error in 'firstpass.am' at line 19: Invalid string format
+Error in 'firstpass.am' at line 20: Invalid string format
+Error in 'firstpass.am' at line 21: Invalid operation
+Error in 'firstpass.am' at line 22: Missing operand
+Error in 'firstpass.am' at line 23: Extra content after operands
+Error in 'firstpass.am' at line 24: Invalid comma
+Error in 'firstpass.am' at line 25: Missing comma between operands
+Error in 'firstpass.am' at line 26: Invalid addressing mode
+Error in 'firstpass.am' at line 27: Invalid addressing mode
+Error in 'firstpass.am' at line 28: Invalid addressing mode
+Error in 'firstpass.am' at line 29: Invalid immediate value
+Error in 'firstpass.am' at line 30: Invalid immediate value
+Error in 'firstpass.am' at line 31: Operation expects different number of operands
+Error in 'firstpass.am' at line 32: Operation expects different number of operands
+Error in 'firstpass.am' at line 33: Directive missing symbol
+Error in 'firstpass.am' at line 34: Extra content after declaration
+Error in 'firstpass.am' at line 35: Extra content after operands
+Error in 'firstpass.am' at line 36: Invalid symbol name: first character must be alphabetic
+Error in 'firstpass.am' at line 37: Invalid symbol name: first character must be alphabetic
+Error in 'firstpass.am' at line 38: Invalid symbol name: only alphanumeric characters allowed
+Error in 'firstpass.am' at line 39: Invalid symbol name: first character must be alphabetic

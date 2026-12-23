@@ -1,0 +1,6 @@
+        mov     #10, r0
+AGAIN:  dec     r0
+        cmp     r0, #0
+        bne     &AGAIN
+        prn     #-1
+        stop

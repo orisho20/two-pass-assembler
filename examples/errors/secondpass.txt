@@ -1,0 +1,5 @@
+Error in 'secondpass.am' at line 2: Symbol can't be both external and entry
+Error in 'secondpass.am' at line 3: Symbol not in symbol table
+Error in 'secondpass.am' at line 4: Symbol not in symbol table
+Error in 'secondpass.am' at line 5: External symbol cannot use relative addressing
+Error in 'secondpass.am' at line 6: Relative addressing requires a code label
